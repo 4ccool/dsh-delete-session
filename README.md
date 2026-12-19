@@ -1,4 +1,4 @@
-# @4ccool/dsh-delete-session
+# 4ccool/dsh-delete-session
 
 Adds a **删除会话 / Delete session** action to a session's context menu, directly below the built-in **归档会话 / Archive session** action.
 
