@@ -1,0 +1,3 @@
+- insert:
+    - id: delete-session
+      name: '@4ccool/dsh-delete-session'

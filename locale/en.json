@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Delete session",
+    "description": "Adds a red \"Delete session\" action below \"Archive session\" in a session's context menu. After a confirmation, the conversation and all of its records are permanently removed. Sessions with running work are refused until their work stops."
+  }
+}
