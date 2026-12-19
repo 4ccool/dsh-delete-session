@@ -1,31 +1,39 @@
-{
-  "format": 1,
-  "title": { "en": "4Ccool plugins", "zh": "4Ccool 的插件" },
-  "plugins": [
-    {
-      "name": "@4ccool/dsh-delete-session",
-      "title": { "en": "Delete session", "zh": "删除会话" },
-      "description": {
-        "en": "Adds a red \"Delete session\" action below \"Archive session\" in a session's context menu. After a confirmation, the conversation and all of its records are permanently removed. Sessions with running work are refused until their work stops.",
-        "zh": "在会话右键菜单的“归档会话”下方添加红色的“删除会话”操作。确认后该会话及其全部记录将被永久删除；正在运行任务的会话会拒绝删除，直到任务停止。"
-      },
-      "icon": "icons/dsh-delete-session.svg",
-      "author": "4Ccool",
-      "repository": {
-        "url": "https://github.com/4ccool/dsh-delete-session"
-      },
-      "versions": [
-        {
-          "version": "1.0.0",
-          "publishTimestamp": 1797677869,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/4ccool/dsh-delete-session",
-            "commit": "REPLACE_WITH_40_HEX_COMMIT_SHA"
-          },
-          "engines": { "dsh": "^0.3.0-rc.4" }
-        }
-      ]
-    }
-  ]
+﻿{
+    "format":  1,
+    "title":  {
+                  "en":  "4Ccool plugins",
+                  "zh":  "4Ccool 的插件"
+              },
+    "plugins":  [
+                    {
+                        "name":  "@4ccool/dsh-delete-session",
+                        "title":  {
+                                      "en":  "Delete session",
+                                      "zh":  "删除会话"
+                                  },
+                        "description":  {
+                                            "en":  "Adds a red \"Delete session\" action below \"Archive session\" in a session\u0027s context menu. After a confirmation, the conversation and all of its records are permanently removed. Sessions with running work are refused until their work stops.",
+                                            "zh":  "在会话右键菜单的“归档会话”下方添加红色的“删除会话”操作。确认后该会话及其全部记录将被永久删除；正在运行任务的会话会拒绝删除，直到任务停止。"
+                                        },
+                        "icon":  "icons/dsh-delete-session.svg",
+                        "author":  "4Ccool",
+                        "repository":  {
+                                           "url":  "https://github.com/4ccool/dsh-delete-session"
+                                       },
+                        "versions":  [
+                                         {
+                                             "version":  "1.0.0",
+                                             "publishTimestamp":  1797680728,
+                                             "source":  {
+                                                            "type":  "git",
+                                                            "url":  "https://github.com/4ccool/dsh-delete-session",
+                                                            "commit":  "c34a880d3786e69abb03aadd973482dcd4e70a34"
+                                                        },
+                                             "engines":  {
+                                                             "dsh":  "^0.3.0-rc.4"
+                                                         }
+                                         }
+                                     ]
+                    }
+                ]
 }
